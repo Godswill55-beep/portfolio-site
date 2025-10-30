@@ -13,10 +13,11 @@
 <section class="hero" id="home">
   <div class="hero-content">
     <h1>Hi, I'm OG TechWise 👋</h1>
-    <p>A passionate web developer learning to build modern and responsive websites.</p>
-    <a href="#services" class="hero-btn">Explore My Work</a>
+    <p>Frontend Developer | Creating modern and responsive websites</p>
+    <a href="#projects" class="hero-btn">View My Work</a>
   </div>
 </section>
+
 
   <!-- 🧭 Navigation Bar -->
   <header>
@@ -30,27 +31,38 @@
       <li><a href="#home">Home</a></li>
       <li><a href="#about">About</a></li>
       <li><a href="#services">Services</a></li>
+      <li><a href="#projects">Projects</a></li>  <!-- Updated -->
       <li><a href="#contact">Contact</a></li>
     </ul>
   </nav>
 </header>
 
-  <!-- 🏠 Home Section -->
-  <section id="home" class="fade-in">
-    <h1>Welcome to My Website</h1>
-    <p>This is a simple webpage I'm learning to build.</p>
-    <button onclick="showMessage()">Click Me!</button>
-    <p id="output"></p>
-  </section>
 
   <!-- 👤 About Section -->
   <section id="about" class="fade-in">
-    <h2>About Me</h2>
-    <p>
-      Hi! I'm <strong>OG TechWise</strong>. I'm learning web development and building my first responsive website.
-      I enjoy creating websites, learning new coding skills, and improving every day.
-    </p>
-  </section>
+  <h2>About Me</h2>
+
+  <div class="about-container">
+    <img src="image.jpg" alt="OG TechWise" class="profile-img">
+
+    <div class="about-text">
+      <p>
+        Hi! I'm <strong>OG TechWise</strong>, a passionate <strong>Frontend Developer</strong> focused on creating modern, responsive, and user-friendly websites. I enjoy building projects that solve real problems and learning new web technologies every day.
+      </p>
+
+      <h3>My Skills</h3>
+      <ul class="skills-list">
+        <li>HTML5 & CSS3</li>
+        <li>JavaScript (ES6+)</li>
+        <li>Responsive Web Design</li>
+        <li>Git & GitHub</li>
+        <li>Basic SEO & Performance Optimization</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+
 
   <!-- 💼 Services Section -->
   <section id="services" class="fade-in">
@@ -71,12 +83,35 @@
     </div>
   </section>
 
+  <!-- 💼 Projects Section -->
+<section id="projects" class="fade-in">
+  <h2>My Projects</h2>
+  <div class="service-container">
+    <div class="service-box">
+      <h3>Portfolio Website</h3>
+      <p>My first responsive portfolio built with HTML, CSS, and JS.</p>
+      <a href="https://godswill55-beep.github.io/frontend-v2/" target="_blank">View Live</a>
+    </div>
+    <div class="service-box">
+      <h3>Project Two</h3>
+      <p>Description of another project you want to showcase.</p>
+      <a href="#" target="_blank">View Live</a>
+    </div>
+    <div class="service-box">
+      <h3>Project Three</h3>
+      <p>Description of another project you want to showcase.</p>
+      <a href="#" target="_blank">View Live</a>
+    </div>
+  </div>
+</section>
+
+
   <!-- 📞 Contact Section Form -->
 <section id="contact" class="fade-in">
   <h2>Contact Me📞</h2>
   <form class="contact-form" onsubmit="return handleSubmit(event)">
-    <input type="text" id="name" placeholder="Your Name" required>
-    <input type="email" id="email" placeholder="Your Email" required>
+    <input type="text" id="name" placeholder="Name" required>
+    <input type="email" id="email" placeholder="Email" required>
     <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
     <button type="submit">Send Message</button>
   </form>
